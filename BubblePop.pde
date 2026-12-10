@@ -33,5 +33,5 @@ void setup(){
 }
 
 void draw(){
-  background(200, 224, 206);
+  background(174, 139, 199);
 }
