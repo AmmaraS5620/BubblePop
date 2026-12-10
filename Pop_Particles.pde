@@ -1,2 +1,3 @@
 //Fun pop animation :9
-class PopParticle
+class PopParticle {
+}
