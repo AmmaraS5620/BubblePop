@@ -3,8 +3,9 @@ class NormalBubble {
   PVector position;
   PVector velocity;
   PVector acceleration;
+  
   float radius;
-  color bubbleColor;
+  color bubbleColour;
   int spawnTime;
   int lifespan;
 }

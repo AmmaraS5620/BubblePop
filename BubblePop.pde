@@ -13,6 +13,9 @@ ArrayList<GoldBubble> goldBubbles; //for the bubbles rewarding 2pts
 ArrayList<DarkBubble> darkBubbles; //for the bubbles that take hp
 ArrayList<PopParticle> particles; //for little droplets!
 
+//setting up the time intervals between each bubble
+int lastSpawnTime = 0;
+int spawnInterval = 1000; //1000 so that a new bubble spawns every 1.0 seconds
 
 void setup(){
   size(400,400);
