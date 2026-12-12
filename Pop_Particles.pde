@@ -20,7 +20,7 @@ class PopParticle {
   alpha = 255;
   particleColour = c;
   }
-  void update() {
+  void update() {// for making the particles disappear slowly
     velocity.add(acceleration);
     position.add(velocity);
     alpha -= 10;
