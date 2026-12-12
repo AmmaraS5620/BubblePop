@@ -46,7 +46,7 @@ class GoldBubble {
     }
   }
   
-  void display() {//creates the drawing of the bubbles
+  void display() {
     fill(bubbleColour, 210);
     stroke(255, 240, 150);
     strokeWeight(2);
